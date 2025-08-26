@@ -1,30 +1,82 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ihaddad\\source\\repos\\temp1\\",
+  "WorkspaceRootPath": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\source\\repos\\temp1\\temp1\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\source\\repos\\temp1\\temp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\tablebookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\tablebookings\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\source\\repos\\temp1\\temp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\tablebookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\tablebookings\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\home\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\source\\repos\\temp1\\temp1\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\source\\repos\\temp1\\temp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\controllers\\tablebookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\controllers\\tablebookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\source\\repos\\temp1\\temp1\\views\\home\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\book.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\migrations\\20250825115450_mmlsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\migrations\\20250825115450_mmlsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\models\\yazancontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\models\\yazancontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\views\\home\\menu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\wwwroot\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\wwwroot\\css\\bootstrap.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\wwwroot\\css\\style.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\wwwroot\\css\\style.scss||{181FE41B-5A5D-479F-9F8F-BF665F4EBC2A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\migrations\\20250825121815_mmlsvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\migrations\\20250825121815_mmlsvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\migrations\\20250825115202_mmls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\migrations\\20250825115202_mmls.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\migrations\\20250825115032_mml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\migrations\\20250825115032_mml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|c:\\users\\ihaddad\\desktop\\new folder (2)\\temp1\\temp1\\migrations\\20250825114329_mm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2260A21-965B-4E8B-B933-4BE23F3D179D}|temp1\\temp1.csproj|solutionrelative:temp1\\migrations\\20250825114329_mm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,85 +86,236 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "temp1\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "temp1\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAD4EAAAAAAAAAAAAAFEEAAALAAAAAAAAAA==",
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\TableBookings\\Create.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\TableBookings\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\TableBookings\\Create.cshtml",
+              "RelativeToolTip": "temp1\\Views\\TableBookings\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T12:27:54.381Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "About.cshtml",
-              "DocumentMoniker": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\About.cshtml",
-              "RelativeDocumentMoniker": "temp1\\Views\\Home\\About.cshtml",
-              "ToolTip": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\About.cshtml",
-              "RelativeToolTip": "temp1\\Views\\Home\\About.cshtml",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAqwCcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T12:22:16.434Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Book.cshtml",
-              "DocumentMoniker": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\Book.cshtml",
-              "RelativeDocumentMoniker": "temp1\\Views\\Home\\Book.cshtml",
-              "ToolTip": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\Book.cshtml",
-              "RelativeToolTip": "temp1\\Views\\Home\\Book.cshtml",
-              "ViewState": "AgIAADgAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T12:21:02.811Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Menu.cshtml",
-              "DocumentMoniker": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\Menu.cshtml",
-              "RelativeDocumentMoniker": "temp1\\Views\\Home\\Menu.cshtml",
-              "ToolTip": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Home\\Menu.cshtml",
-              "RelativeToolTip": "temp1\\Views\\Home\\Menu.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8CAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T12:19:22.73Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "temp1\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "temp1\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCAAAAAeAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T12:18:23.517Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-25T12:26:35.052Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "temp1\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\ihaddad\\source\\repos\\temp1\\temp1\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "temp1\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAG8AAAAAAAAAAAAAAHIAAAAWAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\TableBookings\\Index.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\TableBookings\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\TableBookings\\Index.cshtml",
+              "RelativeToolTip": "temp1\\Views\\TableBookings\\Index.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAC8AAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-08-21T12:10:20.196Z",
+              "WhenOpened": "2025-08-25T12:25:53.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TableBookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Controllers\\TableBookingsController.cs",
+              "RelativeDocumentMoniker": "temp1\\Controllers\\TableBookingsController.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Controllers\\TableBookingsController.cs",
+              "RelativeToolTip": "temp1\\Controllers\\TableBookingsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwD0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:25:11.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "style.scss",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\wwwroot\\css\\style.scss",
+              "RelativeDocumentMoniker": "temp1\\wwwroot\\css\\style.scss",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\wwwroot\\css\\style.scss",
+              "RelativeToolTip": "temp1\\wwwroot\\css\\style.scss",
+              "ViewState": "AgIAAIMCAAAAAAAAAAD4v5gCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002663|",
+              "WhenOpened": "2025-08-25T08:47:53.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "temp1\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:27:54.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "temp1\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:22:16.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\Book.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\Home\\Book.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\Book.cshtml",
+              "RelativeToolTip": "temp1\\Views\\Home\\Book.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:21:02.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Menu.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\Menu.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\Home\\Menu.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Home\\Menu.cshtml",
+              "RelativeToolTip": "temp1\\Views\\Home\\Menu.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAALcCAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:19:22.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "temp1\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "temp1\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T12:18:23.517Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "temp1\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "temp1\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAEIAAABxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-21T12:10:20.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250825121815_mmlsvc.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825121815_mmlsvc.cs",
+              "RelativeDocumentMoniker": "temp1\\Migrations\\20250825121815_mmlsvc.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825121815_mmlsvc.cs",
+              "RelativeToolTip": "temp1\\Migrations\\20250825121815_mmlsvc.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T12:18:15.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\appsettings.json",
+              "RelativeDocumentMoniker": "temp1\\appsettings.json",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\appsettings.json",
+              "RelativeToolTip": "temp1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T10:56:02.398Z",
               "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "bootstrap.css",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\wwwroot\\css\\bootstrap.css",
+              "RelativeDocumentMoniker": "temp1\\wwwroot\\css\\bootstrap.css",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\wwwroot\\css\\bootstrap.css",
+              "RelativeToolTip": "temp1\\wwwroot\\css\\bootstrap.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-25T10:48:27.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Program.cs",
+              "RelativeDocumentMoniker": "temp1\\Program.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Program.cs",
+              "RelativeToolTip": "temp1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T10:56:16.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250825115450_mmlsv.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825115450_mmlsv.cs",
+              "RelativeDocumentMoniker": "temp1\\Migrations\\20250825115450_mmlsv.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825115450_mmlsv.cs",
+              "RelativeToolTip": "temp1\\Migrations\\20250825115450_mmlsv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:54:52.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250825115202_mmls.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825115202_mmls.cs",
+              "RelativeDocumentMoniker": "temp1\\Migrations\\20250825115202_mmls.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825115202_mmls.cs",
+              "RelativeToolTip": "temp1\\Migrations\\20250825115202_mmls.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:52:03.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250825115032_mml.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825115032_mml.cs",
+              "RelativeDocumentMoniker": "temp1\\Migrations\\20250825115032_mml.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825115032_mml.cs",
+              "RelativeToolTip": "temp1\\Migrations\\20250825115032_mml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:50:32.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20250825114329_mm.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825114329_mm.cs",
+              "RelativeDocumentMoniker": "temp1\\Migrations\\20250825114329_mm.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Migrations\\20250825114329_mm.cs",
+              "RelativeToolTip": "temp1\\Migrations\\20250825114329_mm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:43:29.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "YazanContext.cs",
+              "DocumentMoniker": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Models\\YazanContext.cs",
+              "RelativeDocumentMoniker": "temp1\\Models\\YazanContext.cs",
+              "ToolTip": "C:\\Users\\ihaddad\\Desktop\\New folder (2)\\temp1\\temp1\\Models\\YazanContext.cs",
+              "RelativeToolTip": "temp1\\Models\\YazanContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T11:05:36.888Z"
             }
           ]
         }

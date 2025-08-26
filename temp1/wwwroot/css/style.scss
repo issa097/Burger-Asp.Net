@@ -13,7 +13,7 @@ $textCol: #1f1f1f;
 }
 
 @mixin second-font {
-  font-family: 'Dancing Script', cursive;
+  font-family: 'Dancing Script', cursive;class="container"
 }
 
 @mixin hero_btn($col1, $col2, $pad1, $pad2, $bRadius) {
@@ -121,6 +121,7 @@ a:focus {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  
 }
 
 .bg-box {
@@ -157,7 +158,7 @@ a:focus {
     }
   }
 
-}
+  }
 
 .header_section {
   padding: 15px 0;
